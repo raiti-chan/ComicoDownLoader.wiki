@@ -1,1 +1,2 @@
-Welcome to the ComicoDownLoader wiki!
+Comicoloader wiki
+Versionβ 
