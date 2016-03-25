@@ -1,2 +1,2 @@
 Comicoloader wiki
-Versionβ 
+Versionβ [ComicoDownloader -β.exe](ComicoDownloader -β.exe)
